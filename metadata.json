@@ -1,0 +1,22 @@
+{
+    "KPlugin": {
+        "Name": "Auto Pin",
+        "Description": "Automatically pins windows on secondary monitors to all desktops",
+        "Icon": "preferences-system-windows",
+        
+        "Authors": [
+            {
+                "Email": "",
+                "Name": "Gavin Stark"
+            }
+        ],
+        "Id": "auto-pin",
+        "Version": "1.0",
+        "License": "GPLv3",
+        "Website": "https://github.com/gstark667/kwin-auto-pin"
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js",
+    "KPackageStructure": "KWin/Script",
+    "X-KDE-ConfigModule": "kwin/effects/configs/kcm_kwin4_genericscripted"
+}
